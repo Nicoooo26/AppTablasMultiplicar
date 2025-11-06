@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">App Tablas Multiplicar</string>
+    <string name="text_tvTitulo">Test de Tablas de Multiplicar</string>
+    <string name="text_btnEmpezar">Empezar Test</string>
+    <string name="texttvInstruccion">Resuelve las siguientes multiplicaciones:</string>
+    <string name="textCorregir">Corregir</string>
+</resources>
